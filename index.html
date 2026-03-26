@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Form quản lý nhân sự -->
+    <form id="form" style="display: none">
+      <input id="fullName" type="text" placeholder="Nhập họ và tên" />
+      <input id="dateBirth" type="date" />
+      <input id="email" type="text" placeholder="Nhập email" />
+      <input id="salary" type="number" placeholder="Nhập lương" />
+      <select id="status">
+        <option value="ACTIVE">Đang hoạt động</option>
+        <option value="INACTIVE">Ngừng hoạt động</option>
+      </select>
+      <button id="btn-close" type="button">Hủy</button>
+      <button id="btn-submit" type="submit">Thêm</button>
+    </form>
+
+    <br />
+
+    <button id="btn-add">Thêm mới</button>
+    <br />
+    <br />
+    <!-- Danh sách nhân sự -->
+
+    <input id="input-search" type="text" placeholder="Tìm kiếm theo tên" />
+    <br />
+    <table border="1">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Họ và tên</th>
+          <th>Ngày sinh</th>
+          <th>Email</th>
+          <th>Lương</th>
+          <th>Trạng thái</th>
+          <th>Chức năng</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
